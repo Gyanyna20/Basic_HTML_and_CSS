@@ -1,0 +1,17 @@
+table {
+	border: 1px solid silver;
+}
+td:hover {
+	background-color: chartreuse;
+	color: black;
+}
+
+tr, th {
+	background-color: rebeccapurple;
+	color: cornsilk;
+}
+
+tr, td {
+	background-color: plum;
+	color: white;
+}
